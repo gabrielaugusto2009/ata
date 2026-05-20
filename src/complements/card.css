@@ -1,0 +1,32 @@
+.card {
+  background-color: white; 
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 250px;
+  margin: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: black;
+  margin: 5px 0;
+}
+
+.card button {
+  background-color: greenyellow;
+  color: purple;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
